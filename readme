@@ -1,0 +1,19 @@
+🎵 Secure Audio Streaming System
+
+A real-time secure audio streaming application built using Python sockets, SSL encryption, and PyAudio. 
+The system allows clients to stream songs from a server, with support for buffering, QoS (Quality of Service), pause/play, and skipping tracks.
+
+requirements
+
+pip install pyaudio pyopenssl
+
+external dependency:
+
+FFmpeg (Required)
+Used by server to convert audio into PCM stream
+Download: https://ffmpeg.org/download.html
+
+After installation:
+
+Update this path in server.py:
+FFMPEG_PATH = r"C:\ffmpeg-...\bin\ffmpeg.exe"
